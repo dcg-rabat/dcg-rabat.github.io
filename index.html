@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#09090b">
+<title>DCG Rabat – Local security community in Rabat, Morocco</title>
+<meta name="description" content="DCG Rabat: a free, open security community in Rabat, Morocco. Talks, workshops and conversation for everyone.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#09090b; --panel:#131316; --line:#27272a; --text:#e4e4e7; --dim:#a1a1aa; --white:#fff; --warn:#f2b84b; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:400 1.0625rem/1.65 Inter,system-ui,sans-serif; }
+  a { color:var(--white); text-underline-offset:3px; }
+  a:focus-visible,.btn:focus-visible { outline:3px solid var(--warn); outline-offset:3px; }
+  .wrap { max-width:60rem; margin:0 auto; padding:0 1.5rem; }
+  .mono { font-family:"JetBrains Mono",ui-monospace,monospace; }
+
+  header.top { border-bottom:1px solid var(--line); }
+  header.top .wrap { display:flex; align-items:center; gap:.9rem; padding-top:.9rem; padding-bottom:.9rem; }
+  header.top img { height:2.6rem; width:2.6rem; object-fit:cover; }
+  header.top b { font-weight:800; letter-spacing:.04em; font-size:1.15rem; }
+  header.top span { color:var(--dim); font-size:.95rem; margin-left:.1rem; }
+  header.top nav { margin-left:auto; display:flex; gap:1.4rem; font-size:.95rem; }
+  header.top nav a { color:var(--dim); text-decoration:none; }
+  header.top nav a:hover { color:var(--white); }
+  @media (max-width:36rem){ header.top nav { display:none; } }
+
+  .hero { padding:4.5rem 0 3.5rem; }
+  .eyebrow { color:var(--dim); font-size:.85rem; letter-spacing:.14em; margin:0 0 1.2rem; }
+  h1 { font-weight:800; font-size:clamp(2.6rem,9vw,5rem); line-height:1; letter-spacing:-.03em; margin:0 0 1.4rem; color:var(--white); }
+  .lead { font-size:1.25rem; color:var(--text); max-width:36rem; margin:0 0 .8rem; }
+  .fr { color:var(--dim); margin:0 0 2rem; max-width:36rem; }
+  .stats { display:flex; flex-wrap:wrap; gap:.5rem 1.5rem; color:var(--dim); font-size:.9rem; padding-top:1.2rem; border-top:1px solid var(--line); }
+  .stats b { color:var(--white); font-weight:500; }
+
+  .btn { display:inline-block; text-decoration:none; padding:.8rem 1.4rem; font-weight:500; border:1px solid var(--white); background:var(--white); color:var(--bg); margin:0 .6rem .6rem 0; }
+  .btn.ghost { background:transparent; color:var(--white); }
+  .btn:hover { background:var(--dim); border-color:var(--dim); color:var(--bg); }
+
+  section { padding:2.5rem 0; border-top:1px solid var(--line); }
+  h2 { font-weight:700; font-size:1.6rem; margin:0 0 1rem; color:var(--white); letter-spacing:-.01em; }
+  p { max-width:40rem; margin:0 0 1rem; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:2rem 3rem; }
+  @media (max-width:42rem){ .cols { grid-template-columns:1fr; } }
+  ul.plain { padding-left:1.2rem; margin:0; }
+  ul.plain li { margin-bottom:.45rem; }
+  dl { margin:0; display:grid; grid-template-columns:8.5rem 1fr; gap:.6rem 1rem; }
+  dt { color:var(--dim); } dd { margin:0; }
+
+  .notice { margin:2rem 0 0; padding:1rem 1.25rem; border:1px solid var(--warn); background:var(--panel); font-size:.97rem; }
+  .notice strong { color:var(--warn); }
+  footer { border-top:1px solid var(--line); padding:1.8rem 0 3rem; color:var(--dim); font-size:.9rem; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <!-- Logo : télécharger jack-white.jpg depuis defcon-groups.org/policies/branding-guidelines.html -->
+    <img src="assets/jack-white.jpg" alt="DEF CON jack" onerror="this.style.display='none'">
+    <b>DCG RABAT</b><span>Morocco</span>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#meetings">Meetings</a><a href="#join">Join</a></nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <p class="eyebrow mono">LOCAL DEF CON COMMUNITY // RABAT</p>
+    <h1>Hackers, makers and curious people in Rabat.</h1>
+    <p class="lead">DCG Rabat is a local group for talks, projects, workshops and conversation. Free and open to everyone, with no professional background required.</p>
+    <p class="fr">Une communauté locale gratuite et ouverte à toutes et tous : étudiants ou non, débutants ou experts.</p>
+    <a class="btn" href="#join">Join the community</a>
+    <a class="btn ghost" href="#meetings">See meetings</a>
+    <div class="stats mono" style="margin-top:2rem">
+      <span>CITY <b>Rabat</b></span>
+      <span>COUNTRY <b>Morocco</b></span>
+      <span>PROPOSED ID <b>DCG212537</b></span>
+      <span>ENTRY <b>Free</b></span>
+    </div>
+  </div>
+
+  <section id="about" class="cols">
+    <div>
+      <h2>Open to everyone</h2>
+      <p>No fees, no membership, no university affiliation required. Students, professionals, hobbyists and beginners are all welcome.</p>
+    </div>
+    <div>
+      <h2>What to expect</h2>
+      <ul class="plain">
+        <li>Short talks on offensive and defensive security</li>
+        <li>Hands-on workshops and small challenges</li>
+        <li>Networking between students and professionals</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="meetings">
+    <h2>Meetings</h2>
+    <dl>
+      <dt>Frequency</dt><dd>Monthly (planned)</dd>
+      <dt>Day and time</dt><dd>Saturday, 3:00 PM local time (planned)</dd>
+      <dt>Duration</dt><dd>About 2 hours</dd>
+      <!-- TODO: remplacer -->
+      <dt>Venue</dt><dd>To be confirmed. Open to the public, non-students included.</dd>
+      <dt>Next meeting</dt><dd>Date announced on our community channel.</dd>
+    </dl>
+  </section>
+
+  <section id="join">
+    <h2>Join</h2>
+    <p>Announcements and questions happen in our open community channel. Everyone can read and post.</p>
+    <!-- TODO: remplacer les liens -->
+    <a class="btn" href="https://t.me/dcgrabat">Community channel</a>
+    <a class="btn ghost" href="mailto:defcon.rabatgrp@yahoo.com">defcon.rabatgrp@yahoo.com</a>
+    <div class="notice" role="note">
+      <strong>Status:</strong> DCG Rabat is applying to the DEF CON Groups program. It is not an official DEF CON Group until written confirmation is received. The name and identifier shown here are proposed and may change.
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    Local organizer: <!-- TODO --> your-handle. We are looking for a backup organizer, get in touch if you want to help.
+  </div>
+</footer>
+</body>
+</html>
