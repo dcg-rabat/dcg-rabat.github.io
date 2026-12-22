@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#000000">
+<title>DCG Rabat – Official DEF CON Group in Rabat, Morocco</title>
+<meta name="description" content="DCG Rabat (DCG212537) is a free, open DEF CON Group in Rabat, Morocco. Talks, workshops and conversation for everyone.">
+<link rel="icon" href="assets/jack-white.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#000; --text:#e8e8ec; --dim:#a8a8b3; --line:#2b2b31; --white:#fff; --blue:#6aa5ff; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { margin:0; background:var(--bg); color:var(--text); font:400 1.0625rem/1.65 Archivo,system-ui,sans-serif; }
+  a { color:var(--white); text-underline-offset:3px; }
+  a:focus-visible { outline:3px solid var(--blue); outline-offset:3px; }
+  .wrap { max-width:62rem; margin:0 auto; padding:0 1.5rem; }
+  .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; }
+  h1,h2,.num { font-stretch:125%; letter-spacing:-.02em; color:var(--white); }
+  p { max-width:40rem; margin:0 0 1rem; }
+
+  header.top { border-bottom:1px solid var(--line); }
+  header.top .wrap { display:flex; align-items:center; gap:.8rem; padding-top:.8rem; padding-bottom:.8rem; }
+  header.top img { width:2.6rem; height:2.6rem; display:block; }
+  header.top b { font-stretch:125%; font-weight:800; font-size:1.1rem; letter-spacing:.01em; color:var(--white); }
+  header.top nav { margin-left:auto; display:flex; gap:1.4rem; font-size:.95rem; }
+  header.top nav a { color:var(--dim); text-decoration:none; }
+  header.top nav a:hover { color:var(--white); }
+  @media (max-width:36rem){ header.top nav { display:none; } }
+
+  .hero { display:grid; grid-template-columns:1fr auto; align-items:center; gap:2.5rem; padding:4rem 0 3rem; }
+  .hero img { width:min(26vw,16rem); height:auto; display:block; }
+  h1 { font-weight:800; font-size:clamp(2.1rem,5.6vw,3.7rem); line-height:1.04; margin:0 0 1.3rem; }
+  .lead { font-size:1.2rem; color:var(--text); }
+  .fr { color:var(--dim); }
+  .btn { display:inline-block; text-decoration:none; padding:.8rem 1.4rem; font-weight:600; border:2px solid var(--white); background:var(--white); color:var(--bg); margin:.4rem .6rem 0 0; }
+  .btn.ghost { background:transparent; color:var(--white); }
+  .btn:hover { background:var(--blue); border-color:var(--blue); color:var(--bg); }
+  @media (max-width:40rem){ .hero { grid-template-columns:1fr; } .hero img { width:9rem; order:-1; } }
+
+  /* The identifier is the memorable thing */
+  .id { border-top:1px solid var(--line); border-bottom:1px solid var(--line); padding:2.5rem 0 2rem; }
+  .num { margin:0; display:flex; flex-wrap:wrap; align-items:baseline; gap:0 .22em; font-weight:900; font-size:clamp(3rem,11.5vw,7.6rem); line-height:1; }
+  .num .dcg { color:transparent; -webkit-text-stroke:2px var(--white); }
+  .num .a { color:var(--white); }
+  .num .b { color:var(--blue); }
+  .legend { list-style:none; margin:1.6rem 0 0; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:1rem 2rem; max-width:40rem; }
+  .legend li { padding-left:1rem; border-left:4px solid var(--white); }
+  .legend li.b { border-color:var(--blue); }
+  .legend b { display:block; font-stretch:125%; font-size:1.3rem; color:var(--white); }
+  .legend span { color:var(--dim); font-size:.97rem; }
+  .id .official { margin:1.6rem 0 0; color:var(--dim); }
+  @media (max-width:34rem){ .legend { grid-template-columns:1fr; } }
+
+  section.block { padding:2.8rem 0; border-bottom:1px solid var(--line); }
+  h2 { font-weight:800; font-size:1.7rem; margin:0 0 1rem; }
+  .cols { display:grid; grid-template-columns:1fr 1fr; gap:2rem 3rem; }
+  @media (max-width:42rem){ .cols { grid-template-columns:1fr; } }
+  ul.plain { padding-left:1.2rem; margin:0; max-width:36rem; }
+  ul.plain li { margin-bottom:.45rem; }
+  dl { margin:0; display:grid; grid-template-columns:9rem 1fr; gap:.6rem 1rem; }
+  dt { color:var(--dim); } dd { margin:0; }
+  @media (max-width:34rem){ dl { grid-template-columns:1fr; gap:0; } dd { margin-bottom:.8rem; } }
+  ol.steps { margin:0; padding-left:1.4rem; max-width:38rem; }
+  ol.steps li { margin-bottom:.7rem; padding-left:.3rem; }
+  ol.steps strong { color:var(--white); }
+
+  footer { padding:2rem 0 3rem; color:var(--dim); font-size:.92rem; }
+  footer p { max-width:44rem; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <img src="assets/jack-white.jpg" alt="DEF CON jack logo">
+    <b>DCG Rabat</b>
+    <nav aria-label="Main"><a href="#about">About</a><a href="#meetings">Meetings</a><a href="#join">Join</a></nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <div class="hero">
+      <div>
+        <h1>Hackers, makers and curious people in Rabat.</h1>
+        <p class="lead">DCG Rabat is a local DEF CON Group for talks, projects, workshops and conversation. Free and open to everyone, no professional background required.</p>
+        <p class="fr">Un groupe DEF CON local, gratuit et ouvert à toutes et tous : étudiants ou non, débutants ou experts.</p>
+        <a class="btn" href="https://t.me/dcgrabat">Join on Telegram</a>
+        <a class="btn ghost" href="#meetings">See meetings</a>
+      </div>
+      <img src="assets/jack-white.jpg" alt="">
+    </div>
+  </div>
+
+  <section class="id" aria-labelledby="id-h">
+    <div class="wrap">
+      <h2 id="id-h" class="sr">Group identifier</h2>
+      <p class="num" aria-label="DCG 212 537"><span class="dcg">DCG</span><span class="a">212</span><span class="b">537</span></p>
+      <ul class="legend">
+        <li class="a"><b>212</b><span>Morocco’s country calling code</span></li>
+        <li class="b"><b>537</b><span>Rabat’s area code</span></li>
+      </ul>
+      <p class="official">DCG Rabat is an official DEF CON Group.</p>
+    </div>
+  </section>
+
+  <div class="wrap">
+    <section id="about" class="block cols">
+      <div>
+        <h2>Open to everyone</h2>
+        <p>No fees, no membership, no university affiliation. Students, professionals, hobbyists and beginners all sit at the same table.</p>
+      </div>
+      <div>
+        <h2>What we do</h2>
+        <ul class="plain">
+          <li>Short talks on offensive and defensive security</li>
+          <li>Hands-on workshops and small challenges</li>
+          <li>Study groups and mentoring</li>
+          <li>Networking between students and professionals</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="meetings" class="block">
+      <h2>Meetings</h2>
+      <dl>
+        <dt>Frequency</dt><dd>Monthly</dd>
+        <dt>Day and time</dt><dd>Saturday, 3:00 PM local time (planned)</dd>
+        <dt>Duration</dt><dd>About 2 hours</dd>
+        <dt>Venue</dt><dd>Shared with each meetup announcement. Open to anyone, no fee, no required purchase.</dd>
+        <dt>Next meetup</dt><dd>Date announced on Telegram.</dd>
+      </dl>
+    </section>
+
+    <section class="block">
+      <h2>How the first meetup works</h2>
+      <ol class="steps">
+        <li><strong>Introductions.</strong> Who we are and what we want to learn.</li>
+        <li><strong>A short lab demo.</strong> One hands-on example to get the conversation going.</li>
+        <li><strong>You pick the next topic.</strong> Suggest one or volunteer to present it.</li>
+      </ol>
+    </section>
+
+    <section id="join" class="block">
+      <h2>Join</h2>
+      <p>Announcements and questions live in our open Telegram channel. Everyone can read and post.</p>
+      <a class="btn" href="https://t.me/dcgrabat">Join on Telegram</a>
+      <a class="btn ghost" href="mailto:defcon.rabatgrp@yahoo.com">defcon.rabatgrp@yahoo.com</a>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Organizer: Ilyas. We are looking for a backup organizer, get in touch if you want to help.</p>
+    <p>DEF CON® and the DEF CON jack are registered trademarks of DEF CON Communications, Inc. Used here as an official DEF CON Group.</p>
+  </div>
+</footer>
+</body>
+</html>
